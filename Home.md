@@ -8,6 +8,13 @@ Here is my text.
 ## Heading 2
 
 Here is my text.
+|Information Type| Description|
+---|---
+|Warning| Prevents...|
+|Hazard| May cause significant danger......|
+
+
+
 
 ### Heading 3
 
