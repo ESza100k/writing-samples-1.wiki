@@ -13,13 +13,10 @@ Here is my text.
 |Warning| Prevents...|
 |Hazard| May cause significant danger......|
 
-
-
-
 ### Heading 3
 
 Here is my text.
-| [An image of sofa.] (https://github.com/ESza100k/writing-samples-1/blob/main/1691499612636.jpg)
+|[An image of sofa. ](https://github.com/ESza100k/writing-samples-1/blob/main/1691499612636.jpg)
 
 
 #### Heading 4
