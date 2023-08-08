@@ -1,5 +1,5 @@
 # Table of Contents
-1. [My Topic Title](#Heading-1)
+1. [My Topic Title](#heading-1)
 2. [My topic subtitle](#my-topic-subtitle)
 
 # Heading 1
@@ -17,7 +17,7 @@ Here is my text.
 |Warning| Prevents...|
 |Hazard| May cause significant danger......|
 
-### Heading 3
+### This is long title for place to link to
 
 Here is my text.
 ![An image of sofa. ](https://github.com/ESza100k/writing-samples-1/blob/main/1691499612636.jpg)
