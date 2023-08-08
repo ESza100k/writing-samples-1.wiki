@@ -1,5 +1,7 @@
 # Heading 1
 Here is my text.
+|cool1|cool2|cool3|
+---|---|---
 
 ## Heading 2
 
