@@ -3,7 +3,7 @@
 2. [My topic subtitle](#my-topic-subtitle)
 3. [Title longer](#this-is-long-title-for-place-to-link-to)
 
-# Heading 1
+# Heading short 1
 Here is my text.
 |cool1|cool2|cool3|
 ---|---|---
