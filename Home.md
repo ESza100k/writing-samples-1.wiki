@@ -19,6 +19,7 @@ Here is my text.
 ### Heading 3
 
 Here is my text.
+|[An image of sofa. ](https://github.com
 
 
 #### Heading 4
