@@ -2,6 +2,8 @@
 Here is my text.
 |cool1|cool2|cool3|
 ---|---|---
+|col_text1|col_text2|col_text3
+|col_text4|col_text5|col_text6
 
 ## Heading 2
 
