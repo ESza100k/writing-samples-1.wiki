@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#my-topic-subtitle)
+
 # Heading 1
 Here is my text.
 |cool1|cool2|cool3|
@@ -25,3 +29,5 @@ Here is my text.
 
 Welcome to the writing-samples-1 wiki!
 [esza100k@gmail.com](mailto:esza100k@gmail.com)
+
+
